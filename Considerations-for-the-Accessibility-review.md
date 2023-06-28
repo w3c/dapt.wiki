@@ -55,34 +55,34 @@ Tasks:
    - [ ] Authors can clearly indicate the target of a hyperlink and function of a control.
    - [X] Authors can indicate content language, for the page as a whole and for blocks of content.
    - [ ] Authors can support understanding of abbreviations / acronyms / initialisms, idioms, jargon, etc.
-   - [ ] Authors can support correct machine pronunciation of ambiguously spelled terms (e.g., in the phrase "I am content with this content" there are different correct pronunciations of the lexeme "content").
+   - [ ] Authors can support correct machine pronunciation of ambiguously spelled terms (e.g., in the phrase "I am content with this content" there are different correct pronunciations of the lexeme "content"). **This is something we plan to add in future.**
    - [ ] Authors can identify regions of content, particularly the "main" region.
-   - [ ] Declarative mechanisms (that have accessibility semantics pre-defined in the spec) are used to implement technology features whenever possible.
+   - [X] Declarative mechanisms (that have accessibility semantics pre-defined in the spec) are used to implement technology features whenever possible. **We don't define accessibility semantics explicitly**
    - [X] There are unambiguous ways to express relationships between units of content, such as object nesting, ID referencing, etc.
    - [X] Prefer structural semantics to presentational semantics.
    - [ ] When providing presentational semantics, they can be easily mapped to structural semantics, e.g., to support restyling or meaningful exposure to accessibility APIs.
    - [ ] Support a comprehensive set of authoring use cases to minimize the need for alternative content. (e.g., don't make authors resort to text in images to get the style they want).
    - [X] Semantics allow precise and replicable location information in the document to be determined.
-   - [X] Semantics exist to convey meaning that is commonly conveyed via presentation.
+   - [X] Semantics exist to convey meaning that is commonly conveyed via presentation. **Few things like headings are relevant here**
 - [X] If technology provides time-based visual media (see also the Media Accessibility Checklist)      
    - [X] It is possible for authors to provide detailed text descriptions, audio descriptions, or both of the important content in the media.
    - [X] It is possible for authors to synchronize descriptions with the visual content.
-   - [ ] It is possible for to provide descriptions even when the content is live.
-   - [ ] User can pause, stop, replay media.
+   - [ ] It is possible for to provide descriptions even when the content is live. **No support for live is intended**
+   - [ ] User can pause, stop, replay media. **Out of scope**
    - [X] Users can send output to alternate device.
 - [X] If technology provides audio     
    - [X] It is possible for authors to provide transcriptions.
    - [X] It is possible for authors to provide synchronized captions, either open (on by default for all users).
-   - [ ] User can adjust volume level
-   - [ ] Contrast between foreground and background audio is sufficient
+   - [ ] User can adjust volume level **Arguably out of scope but semantics of mixing instructions can be overridden**
+   - [X] Contrast between foreground and background audio is sufficient **Technology allows this - it depends on the document author**
    - [X] Unnecessary background audio can be muted separately from the foreground audio
-   - [ ] Technology does not include triggers for audiosensitive seizures or allows those triggers to be disabled.
-- [ ] If technology allows time limits 
+   - [ ] Technology does not include triggers for audiosensitive seizures or allows those triggers to be disabled. **Not enough information to assess this**
+- [ ] If technology allows time limits **The time limits are not limits on the user - if extended descriptions are needed they can be implemented in players - we have not identified any additional signalling needed in DAPT for this.**
    - [ ] A feature exists to allow time limits to be extended.
    - [ ] Time limits for different parts of a task, such as reading instructions vs providing input, can be set separately.
 - [X] If technology allows text content
    - [X] Authors can define non-text alternatives for text content.
-   - [ ] Authors can define non-text alternatives for non-text content.
+   - [ ] Authors can define non-text alternatives for non-text content. **Not relevant directly, but users can use AT to render audio as Braille, for example, via the text alternative to the audio**
 
 <details><summary>By definition all of the objects have an inherent text representation.</summary>
 
@@ -93,13 +93,18 @@ Tasks:
 
 </details>
 
-- [X] If technology provides content fallback mechanisms, whether text or other formats
+<details><summary>No content fallback mechanisms are provided.</summary>
+
+- [ ] If technology provides content fallback mechanisms, whether text or other formats
    - [ ] Authors can explicitly mark content as not needing alternative content because it does not perform an important role.
    - [ ] Content can explicitly indicate when author declined to provide alternative content.
    - [ ] Content can explicitly indicate that authoring tool is unable to generate or obtain alternative content.
-   - [X] Authors can explicitly associate alternative content with the primary content.
-   - [X] Authors can associate multiple types and instances of alternative content with primary content.
-   - [X] Alternate content can be easily found from the initial content.
+   - [ ] Authors can explicitly associate alternative content with the primary content.
+   - [ ] Authors can associate multiple types and instances of alternative content with primary content.
+   - [ ] Alternate content can be easily found from the initial content.
+
+</details>
+
 - [ ] If technology provides visual graphics   
    - [ ] Item
 - [X] If technology provides internationalization support      
@@ -119,3 +124,9 @@ Tasks:
    - [ ] It is possible to use third-party accessibility enhancement services while using the protocol.
 
 </details>
+
+## Textual description and explanations of the accessibility considerations
+
+DAPT defines a document format for exchange and distribution of accessible or localised alternatives, for use with video media.
+
+The expected working model is that authoring tools will present the contents of a DAPT document, visually, but that those contents will be provided to end users, i.e. consumers of the video media, either as an alternative or modified audio experience, or as a text alternative to the media. That text alternative is not expected to be styled for presentation but can be used as the basis for creating accessible subtitles or captions, for example, in a different format such as IMSC Text Profile.
