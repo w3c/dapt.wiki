@@ -5,7 +5,7 @@ See [[Wide Review Email Template]] for liaison email text.
 Liaisons to be sent to coordination groups listed in the [Charter](https://www.w3.org/2023/04/timed-text-wg-charter.html#coordination), liaisons from the [W3C Liaisons page](https://www.w3.org/liaisons/) plus specific requested others e.g. DVB, EBU Timed Text group:
 
 **Charter**
-* [ ] [Accessible Platform Architectures (APA) Working Group](https://www.w3.org/WAI/APA/)
+* (part of HR) [Accessible Platform Architectures (APA) Working Group](https://www.w3.org/WAI/APA/)
 * [ ] [Audio Description Community Group](https://www.w3.org/community/audio-description/)
 * [ ] [CSS Working Group](https://www.w3.org/Style/CSS/)
 * [ ] [Media and Entertainment Interest Group](https://www.w3.org/2011/webtv/)
