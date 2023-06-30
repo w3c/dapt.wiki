@@ -1,0 +1,48 @@
+## Liaison emails
+
+See [[Wide Review Email Template]] for liaison email text.
+
+Liaisons to be sent to coordination groups listed in the [Charter](https://www.w3.org/2023/04/timed-text-wg-charter.html#coordination), liaisons from the [W3C Liaisons page](https://www.w3.org/liaisons/) plus specific requested others e.g. DVB, EBU Timed Text group:
+
+**Charter**
+* [ ] [Accessible Platform Architectures (APA) Working Group](https://www.w3.org/WAI/APA/)
+* [ ] [Audio Description Community Group](https://www.w3.org/community/audio-description/)
+* [ ] [CSS Working Group](https://www.w3.org/Style/CSS/)
+* [ ] [Media and Entertainment Interest Group](https://www.w3.org/2011/webtv/)
+* [ ] [Media Working Group](https://www.w3.org/media-wg/)
+* [ ] [Web Media Text Tracks Community Group](https://www.w3.org/community/texttracks/)
+* [ ] [Immersive Web Community Group](https://www.w3.org/community/immersive-web/)
+* [ ] [HTML Working Group](https://www.w3.org/groups/wg/htmlwg)
+* [ ] [Immersive Captions Community Group](https://www.w3.org/groups/cg/immersive-captions)
+
+**Liaisons** filtered by Timed Text, Media and Entertainment, accessibility-specific (e.g. WAI), "generic" where relevant and Voice.
+* [ ] 3GPP 3rd Generation Partnership Project
+* [ ] [Association of Radio Industries and Businesses (ARIB)](https://www.arib.or.jp/)
+* [ ] [Advanced Television Systems Committee (ATSC)](https://www.atsc.org/cms/)
+* [ ] [CableLabs (W3C Member)](https://www.cablelabs.com/)
+* [ ] [Consumer Technologies Association (CTA)](https://www.cta.tech/)
+* [ ] DASH Industry Forum (DASH-IF)
+* [ ] [Digital TV Group](https://www.dtg.org.uk/)
+* [ ] European Broadcasting Union (EBU, W3C Member)
+* [ ] [Global Initiative for Inclusive ICTs (G3ICT)](https://www.g3ict.org/)
+* [ ] Hybrid Broadcast Broadband TV (HbbTV)
+* [ ] [IGF Dynamic Coalition on Accessibility and Disability (DCAD)](https://www.intgovforum.org/Dynamic%20Coalitions.php?listy=4)
+* [ ] [IPTV Forum Japan](https://www.iptvforum.jp/en/)
+* [ ] [ISO](https://www.iso.ch/) JTC1/[SC 29](https://www.iso.org/committee/45316.html)/WG3 (MPEG Systems)
+* [ ] [ITIC](https://www.itic.org/)
+* [ ] [ITU-T](https://www.itu.int/net/about/itu-t.aspx) [Group 16 IPTV](https://www.itu.int/ITU-T/studygroups/com16/index.asp)
+* [ ] [MovieLabs](https://www.movielabs.com/)
+* [ ] [SMPTE](https://www.smpte.org/)
+* [ ] [Telecommunications Technology Association (TTA)](https://www.tta.or.kr/English/index.jsp)
+* [ ] [VoiceXML Forum](https://www.voicexml.org/) ([MoU with VoiceXML Forum](https://www.w3.org/2001/10/MOU.txt))
+
+**Others**
+* [ ] DVB
+* [ ] ???
+
+## Presentations and conversations
+
+* @nigelmegitt presented to EBU Horizons event November 2022 - [slides](https://bbc.github.io/accessibility-presentations/nigel_megitt_ebu_horizons_2022/index.html)
+* @cconcolato presented to EBU Timed Text group teleconference on 2023-05-02
+* @nigelmegitt presented W3C [MEIG teleconference on 2023-06-06](https://www.w3.org/2023/06/06-me-minutes.html)
+* @nigelmegitt presented to EBU Access Services Experts annual plenary in Belgrade on 2023-06-16 - [slides](https://bbc.github.io/accessibility-presentations/nigel_megitt_ebu_access_services_2023/index.html)
