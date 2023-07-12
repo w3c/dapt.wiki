@@ -54,6 +54,6 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
     - The design of DAPT is effectively to accommodate effective storage, labelling of, and access to localised script events in the context of dubbing and audio description.
 
-12. [ ] _If the spec (or its implementation) makes any reference to or relies on any cultural norms_  **ensure that it can be adapted to suit different cultural norms around the world (ranging from depictions of people or gestures, to expectations about gender roles, to approaches to work and life, etc)**.
+12. [x] _If the spec (or its implementation) makes any reference to or relies on any cultural norms_  **ensure that it can be adapted to suit different cultural norms around the world (ranging from depictions of people or gestures, to expectations about gender roles, to approaches to work and life, etc)**.
 
     - [x] Not applicable
