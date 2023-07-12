@@ -42,7 +42,7 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
     - [x] Not applicable. DAPT requires UTF-8.
 
-9. [ ] _If the spec (or its implementation) defines markup_  **ensure support for internationalisation features and avoid putting human-readable text in attribute values or plain-text elements**.  Also check the detailed guidance for [Markup & syntax](https://www.w3.org/TR/international-specs/#markup).
+9. [x] _If the spec (or its implementation) defines markup_  **ensure support for internationalisation features and avoid putting human-readable text in attribute values or plain-text elements**.  Also check the detailed guidance for [Markup & syntax](https://www.w3.org/TR/international-specs/#markup).
 
     - DAPT uses the vocabulary from TTML. Some elements like ttm:desc only allow plain-text but all other elements used in DAPT support inner markup.
 
