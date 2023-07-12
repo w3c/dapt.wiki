@@ -12,12 +12,11 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
 - DAPT is based off TTML and inherits all the internationalization features
 - Language indication is core to DAPT. Multiple languages can be indicated when text is in different languages (e.g. containing original text and after translation). There are additional discussions regarding indicating the original language even when the original text is no longer present, see https://github.com/w3c/dapt/issues/148. 
-- Text direction is being considered in issue https://github.com/w3c/dapt/issues/163. TTML also allows indicating writing-mode and can be used in DAPT.
+- Text direction is being considered in issue https://github.com/w3c/dapt/issues/163. 
     
 2. [ ] _If the spec (or its implementation) allows content authors to produce typographically appealing text, either in its own right, or in association with graphics._ **take into account the different typographic styles used around the world (for things such as line-breaking, text justification, emphasis or other text decorations, text selection and units, etc.)**  Also check the detailed guidance for [Typographic support](https://www.w3.org/TR/international-specs/#typography).
 
-    Comments_go_here.
-    - [ ] Not applicable
+- The focus of DAPT is the interchange of documents and not their visual rendering. However, if one wants to render a script with styles, the vocabulary and semantics of TTML can be used. This is includes text decoration, vertical text, font, positioning, ...
 
 3. [ ] _If the spec (or its implementation) allows the user to point into text, creates text fragments, concatenates text, allows the user to select or step through text (using a cursor or other methods), etc._ **make allowances for the ways different scripts handle units of text**.  Also check the detailed guidance for [Text-processing](https://www.w3.org/TR/international-specs/#operations).
 
