@@ -23,7 +23,7 @@ Liaisons to be sent to coordination groups listed in the [Charter](https://www.w
 * [ ] [Consumer Technologies Association (CTA)](https://www.cta.tech/)
 * [ ] DASH Industry Forum (DASH-IF)
 * [ ] [Digital TV Group](https://www.dtg.org.uk/)
-* [ ] European Broadcasting Union (EBU, W3C Member)
+* [ ] European Broadcasting Union (EBU)
 * [ ] [Global Initiative for Inclusive ICTs (G3ICT)](https://www.g3ict.org/)
 * [ ] Hybrid Broadcast Broadband TV (HbbTV)
 * [ ] [IGF Dynamic Coalition on Accessibility and Disability (DCAD)](https://www.intgovforum.org/Dynamic%20Coalitions.php?listy=4)
