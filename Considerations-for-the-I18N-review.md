@@ -56,7 +56,4 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
 12. [ ] _If the spec (or its implementation) makes any reference to or relies on any cultural norms_  **ensure that it can be adapted to suit different cultural norms around the world (ranging from depictions of people or gestures, to expectations about gender roles, to approaches to work and life, etc)**.
 
-    Comments go here.
-    - [ ] Not applicable
-
-Short i18n review checklist is [here](https://www.w3.org/International/i18n-drafts/techniques/shortchecklist.html)
+    - [x] Not applicable
