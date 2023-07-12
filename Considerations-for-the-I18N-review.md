@@ -32,7 +32,7 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
 6. [x] _If the spec (or its implementation) captures user input_ **ensure that it also captures metadata about language and text direction, and that it accommodates locale-specific input methods**. 
 
-    - DAPT does not specifiy an input method but a DAPT document represents the output of a capture by a user of what happens in an audio/video program. DAPT provides syntax and semantics for users to add metadata about the capture, such as the language, text-direction, and various annotations.
+    - DAPT does not specifiy an input method but a DAPT document represents the output of a capture by a user of what happens in an audio/video program. DAPT provides syntax and semantics for users to add metadata about the capture, such as the language, text-direction, and various annotations. We are discussing how to make these annotations clear about directionality https://github.com/w3c/dapt/issues/164.
 
 7. [ ] _If the spec (or its implementation) deals with time in any way that will be read by humans and/or crosses time zone boundaries_  **ensure that it will represent time as expected in locales around the world, and manage the relationship between local and global/absolute time**. Also check the detailed guidance for [Local dates, times and formats](https://www.w3.org/TR/international-specs/#locale).
 
