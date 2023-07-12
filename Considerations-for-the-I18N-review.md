@@ -24,12 +24,10 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
 4. [ ] _If the spec (or its implementation) allows searching or matching of text, including syntax and identifiers_ **understand the implications of normalisation, case folding, etc**.  Also check the detailed guidance for [Text-processing](https://www.w3.org/TR/international-specs/#operations).
 
-    Comments_go_here
     - [ ] Not applicable
 
 5. [ ] _If the spec (or its implementation) sorts text_ **ensure that it does so in locally relevant ways**. Also check the detailed guidance for [Text-processing](https://www.w3.org/TR/international-specs/#operations).
 
-    Comments go here.
     - [ ] Not applicable
 
 6. [ ] _If the spec (or its implementation) captures user input_ **ensure that it also captures metadata about language and text direction, and that it accommodates locale-specific input methods**. 
