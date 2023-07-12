@@ -18,5 +18,4 @@ Welcome to the dapt wiki!
 ### Wide Review
 
 * [ ] Liaisons - to be written and sent
-* Other outreach:
-  - (list of other outreach activities to be added here)
+* [[Outreach log|Outreach-log]]
