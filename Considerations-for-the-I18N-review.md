@@ -50,10 +50,9 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
     - DAPT does not deal with addresses, or date formats. Names can be specified for actors or characters and are free-form text, which should support wide variations. All times are media times, and no time zones are involved.
 
-11. [ ] _If the spec (or its implementation) describes a format or data that is likely to need localization._  **ensure that there’s an approach in place which allows effective storage and labelling of, and access to localised alternatives for strings, text, images, etc**.  
+11. [x] _If the spec (or its implementation) describes a format or data that is likely to need localization._  **ensure that there’s an approach in place which allows effective storage and labelling of, and access to localised alternatives for strings, text, images, etc**.  
 
-    Comments go here.
-    - [ ] Not applicable
+    - The design of DAPT is effectively to accommodate effective storage, labelling of, and access to localised script events in the context of dubbing and audio description.
 
 12. [ ] _If the spec (or its implementation) makes any reference to or relies on any cultural norms_  **ensure that it can be adapted to suit different cultural norms around the world (ranging from depictions of people or gestures, to expectations about gender roles, to approaches to work and life, etc)**.
 
