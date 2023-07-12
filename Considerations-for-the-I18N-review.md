@@ -20,8 +20,7 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
 3. [ ] _If the spec (or its implementation) allows the user to point into text, creates text fragments, concatenates text, allows the user to select or step through text (using a cursor or other methods), etc._ **make allowances for the ways different scripts handle units of text**.  Also check the detailed guidance for [Text-processing](https://www.w3.org/TR/international-specs/#operations).
 
-    Comments_go_here.
-    - [ ] Not applicable
+    - [ ] Not applicable. DAPT, just like TTML, uses markup to separate/identify text content.
 
 4. [ ] _If the spec (or its implementation) allows searching or matching of text, including syntax and identifiers_ **understand the implications of normalisation, case folding, etc**.  Also check the detailed guidance for [Text-processing](https://www.w3.org/TR/international-specs/#operations).
 
