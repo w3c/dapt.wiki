@@ -48,7 +48,7 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
 10. [x] _If the spec (or its implementation) deals with names, addresses, time & date formats, etc_  **ensure that the model is flexible enough to cope with wide variations in format, levels of data, etc**.   Also check the detailed guidance for [Local dates, times and formats](https://www.w3.org/TR/international-specs/#locale).
 
-    - DAPT does not deal with addresses, or date formats. Names can be specified for actors or characters and are free-form text, which should support wide variations. Times are meant to be processed by the user agent and not visible to humans.
+    - DAPT does not deal with addresses, or date formats. Names can be specified for actors or characters and are free-form text, which should support wide variations. All times are media times, and no time zones are involved.
 
 11. [ ] _If the spec (or its implementation) describes a format or data that is likely to need localization._  **ensure that there’s an approach in place which allows effective storage and labelling of, and access to localised alternatives for strings, text, images, etc**.  
 
