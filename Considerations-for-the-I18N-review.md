@@ -38,10 +38,9 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
     - [x] Not applicable. DAPT does not use wall-clock times.
 
-8. [ ] _If the spec (or its implementation) allows any character encoding other than UTF-8._  **make sure you have a convincing argument as to why, and then ensure that the character encoding model is correct**.   Also check the detailed guidance for [Characters](https://www.w3.org/TR/international-specs/#characters).
+8. [x] _If the spec (or its implementation) allows any character encoding other than UTF-8._  **make sure you have a convincing argument as to why, and then ensure that the character encoding model is correct**.   Also check the detailed guidance for [Characters](https://www.w3.org/TR/international-specs/#characters).
 
-    Comments go here.
-    - [ ] Not applicable
+    - [x] Not applicable. DAPT requires UTF-8.
 
 9. [ ] _If the spec (or its implementation) defines markup_  **ensure support for internationalisation features and avoid putting human-readable text in attribute values or plain-text elements**.  Also check the detailed guidance for [Markup & syntax](https://www.w3.org/TR/international-specs/#markup).
 
