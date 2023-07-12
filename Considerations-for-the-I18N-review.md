@@ -44,8 +44,7 @@ This short review is for the following spec: [DAPT](https://www.w3.org/TR/dapt/)
 
 9. [ ] _If the spec (or its implementation) defines markup_  **ensure support for internationalisation features and avoid putting human-readable text in attribute values or plain-text elements**.  Also check the detailed guidance for [Markup & syntax](https://www.w3.org/TR/international-specs/#markup).
 
-    Comments go here.
-    - [ ] Not applicable
+    - DAPT uses the vocabulary from TTML. Some elements like ttm:desc only allow plain-text but all other elements used in DAPT support inner markup.
 
 10. [ ] _If the spec (or its implementation) deals with names, addresses, time & date formats, etc_  **ensure that the model is flexible enough to cope with wide variations in format, levels of data, etc**.   Also check the detailed guidance for [Local dates, times and formats](https://www.w3.org/TR/international-specs/#locale).
 
