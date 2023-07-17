@@ -18,29 +18,31 @@ Liaisons to be sent to coordination groups listed in the [Charter](https://www.w
 All the above Charter "coordination" list liaison requests sent 2023-07-17 ~14:05 UTC by Nigel Megitt BCC member-tt@w3.org
 
 **Liaisons** filtered by Timed Text, Media and Entertainment, accessibility-specific (e.g. WAI), "generic" where relevant and Voice.
-* [ ] 3GPP 3rd Generation Partnership Project
-* [ ] [Association of Radio Industries and Businesses (ARIB)](https://www.arib.or.jp/)
-* [ ] [Advanced Television Systems Committee (ATSC)](https://www.atsc.org/cms/)
-* [ ] [CableLabs (W3C Member)](https://www.cablelabs.com/)
-* [ ] [Consumer Technologies Association (CTA)](https://www.cta.tech/)
-* [ ] DASH Industry Forum (DASH-IF)
-* [ ] [Digital TV Group](https://www.dtg.org.uk/)
-* [ ] European Broadcasting Union (EBU)
-* [ ] [Global Initiative for Inclusive ICTs (G3ICT)](https://www.g3ict.org/)
-* [ ] Hybrid Broadcast Broadband TV (HbbTV)
-* [ ] [IGF Dynamic Coalition on Accessibility and Disability (DCAD)](https://www.intgovforum.org/Dynamic%20Coalitions.php?listy=4)
-* [ ] [IPTV Forum Japan](https://www.iptvforum.jp/en/)
-* [ ] [ISO](https://www.iso.ch/) JTC1/[SC 29](https://www.iso.org/committee/45316.html)/WG3 (MPEG Systems)
+* [X] 3GPP 3rd Generation Partnership Project
+* [X] [Association of Radio Industries and Businesses (ARIB)](https://www.arib.or.jp/)
+* [X] [Advanced Television Systems Committee (ATSC)](https://www.atsc.org/cms/)
+* [X] [CableLabs (W3C Member)](https://www.cablelabs.com/)
+* [X] [Consumer Technologies Association (CTA)](https://www.cta.tech/)
+* [X] DASH Industry Forum (DASH-IF)
+* [X] [Digital TV Group](https://www.dtg.org.uk/)
+* [X] European Broadcasting Union (EBU)
+* [X] [Global Initiative for Inclusive ICTs (G3ICT)](https://www.g3ict.org/)
+* [X] Hybrid Broadcast Broadband TV (HbbTV)
+* [X] [IGF Dynamic Coalition on Accessibility and Disability (DCAD)](https://www.intgovforum.org/Dynamic%20Coalitions.php?listy=4)
+* [X] [IPTV Forum Japan](https://www.iptvforum.jp/en/)
+* [X] [ISO](https://www.iso.ch/) JTC1/[SC 29](https://www.iso.org/committee/45316.html)/WG3 (MPEG Systems)
 * [ ] [ITIC](https://www.itic.org/)
-* [ ] [ITU-T](https://www.itu.int/net/about/itu-t.aspx) [Group 16 IPTV](https://www.itu.int/ITU-T/studygroups/com16/index.asp)
-* [ ] [MovieLabs](https://www.movielabs.com/)
-* [ ] [SMPTE](https://www.smpte.org/)
-* [ ] [Telecommunications Technology Association (TTA)](https://www.tta.or.kr/English/index.jsp)
-* [ ] [VoiceXML Forum](https://www.voicexml.org/) ([MoU with VoiceXML Forum](https://www.w3.org/2001/10/MOU.txt))
+* [X] [ITU-T](https://www.itu.int/net/about/itu-t.aspx) [Group 16 IPTV](https://www.itu.int/ITU-T/studygroups/com16/index.asp)
+* [X] [MovieLabs](https://www.movielabs.com/)
+* [X] [SMPTE](https://www.smpte.org/)
+* [X] [Telecommunications Technology Association (TTA)](https://www.tta.or.kr/English/index.jsp)
+* [X] [VoiceXML Forum](https://www.voicexml.org/) ([MoU with VoiceXML Forum](https://www.w3.org/2001/10/MOU.txt))
 
 **Others**
-* [ ] DVB
+* [X] DVB
 * [ ] ???
+
+All the above liaison requests _except_ ITIC sent 2023-07-17 ~15:50 UTC by Nigel Megitt BCC member-tt@w3.org (awaiting contact details for ITIC).
 
 ## Presentations and conversations
 
