@@ -12,4 +12,4 @@ Looking forward to hearing from you.
 
 Kind regards,
 
-Nigel Megitt, co-Chair
+Nigel Megitt, co-Chair W3C TTWG
