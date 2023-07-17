@@ -19,6 +19,7 @@ All the above Charter "coordination" list liaison requests sent 2023-07-17 ~14:0
 
 **Liaisons** filtered by Timed Text, Media and Entertainment, accessibility-specific (e.g. WAI), "generic" where relevant and Voice.
 * [X] 3GPP 3rd Generation Partnership Project
+  * [ ] Resend when correct contact found (Paolo Usai's address bounced)
 * [X] [Association of Radio Industries and Businesses (ARIB)](https://www.arib.or.jp/)
 * [X] [Advanced Television Systems Committee (ATSC)](https://www.atsc.org/cms/)
 * [X] [CableLabs (W3C Member)](https://www.cablelabs.com/)
