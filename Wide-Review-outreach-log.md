@@ -15,7 +15,7 @@ Liaisons to be sent to coordination groups listed in the [Charter](https://www.w
 * [X] [HTML Working Group](https://www.w3.org/groups/wg/htmlwg)
 * [X] [Immersive Captions Community Group](https://www.w3.org/groups/cg/immersive-captions)
 
-All liaison requests sent 2023-07-17 ~14:05 UTC
+All liaison requests sent 2023-07-17 ~14:05 UTC by Nigel Megitt BCC member-tt@w3.org
 
 **Liaisons** filtered by Timed Text, Media and Entertainment, accessibility-specific (e.g. WAI), "generic" where relevant and Voice.
 * [ ] 3GPP 3rd Generation Partnership Project
