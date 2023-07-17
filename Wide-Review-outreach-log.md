@@ -5,15 +5,17 @@ See [[Wide Review Email Template]] for liaison email text.
 Liaisons to be sent to coordination groups listed in the [Charter](https://www.w3.org/2023/04/timed-text-wg-charter.html#coordination), liaisons from the [W3C Liaisons page](https://www.w3.org/liaisons/) plus specific requested others e.g. DVB, EBU Timed Text group:
 
 **Charter**
-* [ ] (also make an HR request) [Accessible Platform Architectures (APA) Working Group](https://www.w3.org/WAI/APA/)
-* [ ] [Audio Description Community Group](https://www.w3.org/community/audio-description/)
-* [ ] [CSS Working Group](https://www.w3.org/Style/CSS/)
-* [ ] [Media and Entertainment Interest Group](https://www.w3.org/2011/webtv/)
-* [ ] [Media Working Group](https://www.w3.org/media-wg/)
-* [ ] [Web Media Text Tracks Community Group](https://www.w3.org/community/texttracks/)
-* [ ] [Immersive Web Community Group](https://www.w3.org/community/immersive-web/)
-* [ ] [HTML Working Group](https://www.w3.org/groups/wg/htmlwg)
-* [ ] [Immersive Captions Community Group](https://www.w3.org/groups/cg/immersive-captions)
+* [X] (also make an HR request) [Accessible Platform Architectures (APA) Working Group](https://www.w3.org/WAI/APA/)
+* [X] [Audio Description Community Group](https://www.w3.org/community/audio-description/)
+* [X] [CSS Working Group](https://www.w3.org/Style/CSS/)
+* [X] [Media and Entertainment Interest Group](https://www.w3.org/2011/webtv/)
+* [X] [Media Working Group](https://www.w3.org/media-wg/)
+* [X] [Web Media Text Tracks Community Group](https://www.w3.org/community/texttracks/)
+* [X] [Immersive Web Community Group](https://www.w3.org/community/immersive-web/)
+* [X] [HTML Working Group](https://www.w3.org/groups/wg/htmlwg)
+* [X] [Immersive Captions Community Group](https://www.w3.org/groups/cg/immersive-captions)
+
+All liaison requests sent 2023-07-17 ~14:05 UTC
 
 **Liaisons** filtered by Timed Text, Media and Entertainment, accessibility-specific (e.g. WAI), "generic" where relevant and Voice.
 * [ ] 3GPP 3rd Generation Partnership Project
