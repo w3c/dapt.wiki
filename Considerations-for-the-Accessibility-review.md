@@ -1,8 +1,8 @@
 Tasks:
 
 * [X] Work through the FAST checklist copied below from [APA FAST Checklist](https://w3c.github.io/fast/checklist.html)
-* [ ] [request a review via GitHub](https://github.com/w3c/a11y-request/issues/new/choose) from [APA](https://www.w3.org/WAI/APA/)
-
+* [X] [request a review via GitHub](https://github.com/w3c/a11y-request/issues/new/choose) from [APA](https://www.w3.org/WAI/APA/)
+  - Request issue is https://github.com/w3c/a11y-request/issues/66
 
 ***
 
