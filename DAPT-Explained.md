@@ -1,14 +1,12 @@
-# [Title]
+# DAPT Explained
 
 ## Authors:
 
-- [Author 1]
-- [Author 2]
-- [etc.]
+- Cyril Concolato
+- Nigel Megitt
 
 ## Participate
-- [Issue tracker]
-- [Discussion forum]
+- [[Issue tracker]](https://github.com/w3c/dapt/issues)
 
 ## Table of Contents [if the explainer is longer than one printed page]
 
