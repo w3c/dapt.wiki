@@ -31,6 +31,9 @@ Further details:
 You should also know that...
 
 [please tell us anything you think is relevant to this review]
+- Exchange document format used both in workflows and in client delivery
+- Not defining any Web API
+- Should help content creators meet the MAUR as there is a gap in the standards space
 
 We'd prefer the TAG provide feedback as :
 
