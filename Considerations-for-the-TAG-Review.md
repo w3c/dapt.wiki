@@ -10,7 +10,7 @@ I'm requesting a TAG review of DAPT.
   - Specification URL: https://w3c.github.io/dapt/
   - Tests: Given the spec is a profile of TTML2, most of the features are already tested in TTML test repo, but we will create incremental tests for the extension features defined in DAPT, they will be available at https://github.com/w3c/dapt-tests 
   - User research: Not applicable
-  - Security and Privacy self-review²: https://github.com/w3c/dapt/wiki/Considerations-for-the-Privacy-and-Security-Reviews
+  - Security and Privacy self-review: https://github.com/w3c/dapt/wiki/Considerations-for-the-Privacy-and-Security-Reviews
   - GitHub repo: https://github.com/w3c/dapt
   - Primary contacts (and their relationship to the specification):
       - Nigel Megitt (@nigelmegitt, BBC), chair of TTWG and co-editor
