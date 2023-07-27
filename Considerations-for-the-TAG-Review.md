@@ -2,50 +2,37 @@ This page provides data points for the review of the DAPT spec by the W3C TAG, b
 
 こんにちは TAG-さん!
 
-I'm requesting a TAG review of [feature name].
+I'm requesting a TAG review of DAPT.
 
 [One paragraph summary of idea, ideally copy-pasted from Explainer introduction]
 
   - Explainer¹ (minimally containing user needs and example code): [url]
-  - Specification URL: [spec url]
-  - Tests: [wpt folder(s), if available]
-  - User research: [url to public summary/results of research]
-  - Security and Privacy self-review²: [url]
-  - GitHub repo (if you prefer feedback filed there): [url]
+  - Specification URL: https://w3c.github.io/dapt/
+  - Tests: Given the spec is a profile of TTML2, most of the features are already tested in TTML test repo, but we will create incremental tests for the extension features defined in DAPT, they will be available at https://github.com/w3c/dapt-tests 
+  - User research: Not applicable
+  - Security and Privacy self-review²: https://github.com/w3c/dapt/wiki/Considerations-for-the-Privacy-and-Security-Reviews
+  - GitHub repo: https://github.com/w3c/dapt
   - Primary contacts (and their relationship to the specification):
-      - [name] ([github username]), [organization/s] (repeat as necessary, we recommend including group chairs and editors in this list)
-  - Organization(s)/project(s) driving the specification: [organization and/or project name]
-  - Key pieces of existing multi-stakeholder review or discussion of this specification:
-  - External status/issue trackers for this specification (publicly visible, e.g. Chrome Status):
+      - Nigel Megitt (@nigelmegitt, BBC), chair of TTWG and co-editor
+      - Cyril Concolato (@cconcolato, Netflix), co-editor
+  - Organization(s)/project(s) driving the specification: TTWG, Netflix, BBC
+  - Key pieces of existing multi-stakeholder review or discussion of this specification: Audio Description Community Group, Media Accessibility User Requirements, GitHub issues created by external parties (ITV, Yella Umbrella, ...), Wide Review results.
+  - External status/issue trackers for this specification (publicly visible, e.g. Chrome Status): Not applicable
 
 Further details:
 
-  - [ ] I have reviewed the TAG's [Web Platform Design Principles](https://www.w3.org/TR/design-principles/)
+  - [x] I have reviewed the TAG's [Web Platform Design Principles](https://www.w3.org/TR/design-principles/)
   - Relevant time constraints or deadlines: [please provide]
-  - The group where the work on this specification is currently being done:
-  - The group where standardization of this work is intended to be done (if current group is a community group or other incubation venue):
-  - Major unresolved issues with or opposition to this specification:
-  - This work is being funded by:
+  - The group where the work on this specification is currently being done: TTWG
+  - The group where standardization of this work is intended to be done (if current group is a community group or other incubation venue): TTWG
+  - Major unresolved issues with or opposition to this specification: None
+  - This work is being funded by: the companies participating in the editing and TTWG
 
 You should also know that...
 
 [please tell us anything you think is relevant to this review]
 
-We'd prefer the TAG provide feedback as (please delete all but the desired option):
+We'd prefer the TAG provide feedback as :
 
   🐛 open issues in our GitHub repo for **each point of feedback**
 
-  ☂️ open a single issue in our GitHub repo **for the entire review**
-
-  💬 leave review feedback as a **comment in this issue** and @-notify [github usernames]
-
-------------------------------------------------------------------------------------
-CAREFULLY READ AND DELETE CONTENT BELOW THIS LINE BEFORE SUBMITTING
-
-Please preview the issue and check that the links work before submitting.
-
-In particular, if anything links to a URL which requires authentication (e.g. Google document), please make sure anyone with the link can access the document. We would prefer fully public documents though, since we work in the open.
-
-¹ We require an explainer to give the relevant context for the spec review, even if the spec has some background information. For background, see our [explanation of how to write a good explainer](https://tag.w3.org/explainers/). We recommend the explainer to be in [Markdown](https://github.github.com/gfm/).
-
-² A Security and Privacy questionnaire helps us understand potential security and privacy issues and mitigations for your design, and can save us asking redundant questions. See https://www.w3.org/TR/security-privacy-questionnaire/.
