@@ -6,7 +6,7 @@ I'm requesting a TAG review of DAPT.
 
 [One paragraph summary of idea, ideally copy-pasted from Explainer introduction]
 
-  - Explainer¹ (minimally containing user needs and example code): [url]
+  - Explainer: https://github.com/w3c/dapt/wiki/Explainer
   - Specification URL: https://w3c.github.io/dapt/
   - Tests: Given the spec is a profile of TTML2, most of the features are already tested in TTML test repo, but we will create incremental tests for the extension features defined in DAPT, they will be available at https://github.com/w3c/dapt-tests 
   - User research: Not applicable
