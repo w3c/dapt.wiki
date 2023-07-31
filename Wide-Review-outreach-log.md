@@ -32,7 +32,6 @@ All the above Charter "coordination" list liaison requests sent 2023-07-17 ~14:0
 * [X] [IGF Dynamic Coalition on Accessibility and Disability (DCAD)](https://www.intgovforum.org/Dynamic%20Coalitions.php?listy=4)
 * [X] [IPTV Forum Japan](https://www.iptvforum.jp/en/)
 * [X] [ISO](https://www.iso.ch/) JTC1/[SC 29](https://www.iso.org/committee/45316.html)/WG3 (MPEG Systems)
-* [ ] [ITIC](https://www.itic.org/)
 * [X] [ITU-T](https://www.itu.int/net/about/itu-t.aspx) [Group 16 IPTV](https://www.itu.int/ITU-T/studygroups/com16/index.asp)
 * [X] [MovieLabs](https://www.movielabs.com/)
 * [X] [SMPTE](https://www.smpte.org/)
@@ -43,7 +42,9 @@ All the above Charter "coordination" list liaison requests sent 2023-07-17 ~14:0
 * [X] DVB
 * [X] [Twitter message from Nigel](https://twitter.com/scarynige/status/1681700199834562567?s=46&t=9U3dwt7t-mqCnK2_rX4vGw)
 
-All the above liaison requests _except_ ITIC sent 2023-07-17 ~15:50 UTC by Nigel Megitt BCC member-tt@w3.org (awaiting contact details for ITIC).
+All the above liaison requests sent 2023-07-17 ~15:50 UTC by Nigel Megitt BCC member-tt@w3.org 
+
+Response received in attempt to find contact details for [ITIC](https://www.itic.org/) : they no longer have any related activities. Removed from the list.
 
 ## Presentations and conversations
 
