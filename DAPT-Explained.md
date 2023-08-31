@@ -59,7 +59,7 @@ An example of DAPT document representing audio descriptions that could be render
     </div>
 ...
 ```
-In this example, additional attributes are provided to drive a text-to-speech engine. These attributes are already defined in TTML2 which in turn can be mapped to [SSML](https://www.w3.org/TR/speech-synthesis11/). The text-to-speech engine can be run server side, in which case, what is delivered to the end user can simply be an audio track. It can also be run client side, for example in a browser. Other audio description examples can be found in the [draft specification](https://w3c.github.io/dapt/), some that include mixing pre-rendered audio recordings or some that include animating gain parameters.
+In this example, additional attributes are provided to drive a text-to-speech engine. These attributes are already defined in TTML2 which in turn can be mapped to [SSML](https://www.w3.org/TR/speech-synthesis11/). The text-to-speech engine can be run server side, in which case, what is delivered to the end user can simply be an audio track. It can also be run client side, for example in a browser. Other audio description examples can be found in the [draft specification](https://w3c.github.io/dapt/), some that include mixing pre-rendered audio recordings (when the quality of a text-to-speech engine is not satisfactory) or some that include animating gain parameters. 
 
 ## Goals [or Motivating Use Cases, or Scenarios]
 
