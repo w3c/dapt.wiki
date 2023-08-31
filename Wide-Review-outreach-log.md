@@ -41,8 +41,9 @@ All the above Charter "coordination" list liaison requests sent 2023-07-17 ~14:0
 **Others**
 * [X] DVB
 * [X] [Twitter message from Nigel](https://twitter.com/scarynige/status/1681700199834562567?s=46&t=9U3dwt7t-mqCnK2_rX4vGw)
+* [X] [MESA](https://lists.w3.org/Archives/Member/member-tt/2023Aug/0001.html) - sent 2023-08-31 14:19 UTC
 
-All the above liaison requests sent 2023-07-17 ~15:50 UTC by Nigel Megitt BCC member-tt@w3.org 
+All the above liaison requests sent 2023-07-17 ~15:50 UTC by Nigel Megitt BCC member-tt@w3.org except where stated as otherwise
 
 Response received in attempt to find contact details for [ITIC](https://www.itic.org/) : they no longer have any related activities. Removed from the list.
 
