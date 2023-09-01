@@ -12,6 +12,8 @@
 
 DAPT (Dubbing and Audio description Profiles of TTML2) defines a profile of the Timed Text Markup Language version 2.0 [[TTML2](https://www.w3.org/TR/ttml2/)] intended to support [dubbing](https://w3c.github.io/dapt/#dfn-dubbing) and [audio description](https://w3c.github.io/dapt/#dfn-audio-description) workflows worldwide and to permit usage of visual presentation features from other TTML2 profiles such as [[IMSC](https://www.w3.org/TR/ttml-imsc1.2/)].
 
+This profile can be used by content providers to meet the MAUR requirements for [Alternative Content Technologies](https://www.w3.org/TR/media-accessibility-reqs/#alternative-content-technologies), specifically described video, subtitles and transcripts.
+
 An illustration of how content can be produced in dubbing and audio description workflows and on where DAPT content fits in is given in the figure below. The different steps in this workflow can be performed by different authors with different tools. DAPT documents can represent content at various stages in this workflow.
 
 <img width="600" alt="Hypothetical combined workflow for audio description and dubbing" src="https://github.com/w3c/dapt/assets/1830314/84d6b464-e0f1-44d8-89ca-81f5527cb2ec">
@@ -161,7 +163,8 @@ For audio description workflows, DAPT integrates audio aspects in three ways:
 - it defines how to associate pre-recorded audio content with text content.
 - it defines mixing instructions, possibly animated, to render audio description content with the rest of the audio programme.  
 
-In the following example, the pre-recorded audio content in `clip3.wav` corresponds to the text `The sails billow in the wind.` and is intended to be mixed with a gain animation at the start and end of the text.
+In the following example, the pre-recorded audio content in `clip3.wav` corresponds to the text `The sails billow in the wind.` and is intended to be mixed with a gain animation at the start and end of the text. This supports the current industry practice to specify gain curves applied to the main programme audio to allow the audio description to be heard more clearly.
+
 ```
 <tt ...
   daptm:workflowType="audioDescription"
@@ -200,6 +203,10 @@ Netflix initially proposed [TTAL](https://netflixtechblog.com/introducing-netfli
 ### WebVTT
 
 The Timed Text Working Group maintains 2 Timed Text formats: TTML and WebVTT. WebVTT is used for subtitling but it is mostly targeted at playback devices and not as an interchange format. While theoretically, it could be possible to extend WebVTT to address DAPT interchange needs, TTML2 already defines most of the required vocabulary, while WebVTT would have needed more work.
+
+## Future extensions
+
+One comment received already is that the format would be useful as a way to exchange post-production scripts of completed programmes, which are a common deliverable to commissioners of television and movie content. Although the initial requirements appear quite narrow, the design makes it feasible to augment the profile to accommodate such additional uses in future iterations. In other words, the design is intended to be open to additional uses, rather than closed to meet only the initial narrow set of requirements.
 
 ## Stakeholder Feedback / Opposition
 
