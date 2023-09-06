@@ -21,6 +21,7 @@ All the above Charter "coordination" list liaison requests sent 2023-07-17 ~14:0
 * [X] 3GPP 3rd Generation Partnership Project
   * [ ] maybe resend if correct contact found (Paolo Usai's address bounced) - but hopefully the generic 3GPP liaisons email address does work.
 * [X] [Association of Radio Industries and Businesses (ARIB)](https://www.arib.or.jp/)
+  * Response received [2023-09-06](https://lists.w3.org/Archives/Member/member-tt/2023Sep/0001.html)
 * [X] [Advanced Television Systems Committee (ATSC)](https://www.atsc.org/cms/)
 * [X] [CableLabs (W3C Member)](https://www.cablelabs.com/)
 * [X] [Consumer Technologies Association (CTA)](https://www.cta.tech/)
