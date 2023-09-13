@@ -22,7 +22,7 @@ I'm requesting a TAG review of DAPT.
 Further details:
 
   - [x] I have reviewed the TAG's [Web Platform Design Principles](https://www.w3.org/TR/design-principles/)
-  - Relevant time constraints or deadlines: Ideally, we'd like to have the feedback by TPAC 2023. If not possible, we would happy to meet at TPAC 2023 to discuss it.
+  - Relevant time constraints or deadlines: We'd like to have a review by October 31, 2023
   - The group where the work on this specification is currently being done: TTWG
   - The group where standardization of this work is intended to be done (if current group is a community group or other incubation venue): TTWG
   - Major unresolved issues with or opposition to this specification: None
