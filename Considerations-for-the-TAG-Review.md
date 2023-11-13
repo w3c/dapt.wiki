@@ -1,6 +1,8 @@
 This page provides data points for the review of the DAPT spec by the W3C TAG, based on https://github.com/w3ctag/design-reviews/issues/new/choose. 
 Issue opened at https://github.com/w3ctag/design-reviews/issues/897
 
+**Review complete: TAG happy for work to go ahead**
+
 こんにちは TAG-さん!
 
 I'm requesting a TAG review of DAPT.
